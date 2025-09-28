@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phân loại Sỏi Thận từ ảnh siêu âm</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Phân loại Sỏi Thận từ ảnh siêu âm</h1>
+        <p>Tải lên ảnh siêu âm để dự đoán khả năng có sỏi thận.</p>
+
+        <div class="upload-section">
+            <input type="file" id="imageUpload" accept="image/*">
+            <button id="predictButton">Phân tích ảnh</button>
+        </div>
+
+        <div class="image-preview" id="imagePreview">
+            <img id="uploadedImage" src="#" alt="Ảnh siêu âm" style="display: none;">
+            <p id="previewPlaceholder">Ảnh siêu âm sẽ hiển thị ở đây</p>
+        </div>
+
+        <div class="result-section" id="resultSection" style="display: none;">
+            <h2>Kết quả dự đoán:</h2>
+            <p id="predictionResult"></p>
+            <p id="confidenceResult"></p>
+        </div>
+
+        <div class="error-message" id="errorMessage" style="display: none;">
+            <p>Đã có lỗi xảy ra. Vui lòng thử lại.</p>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
